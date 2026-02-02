@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+}
+
+body{
+    background-color: black;
+    color: white;   
+}
+
+.parent{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px ;
+    justify-content: space-evenly;
+    height: 100%;
+    margin: auto;
+    width: 90%;
+    border-radius: 5px;
+    align-items: center;
+    background-color: rgba(11, 112, 112, 0.35);
+    box-shadow: 2px 2px 10px 10px white;
+}
+.card{
+    background-color:white;
+    height: 450px;
+    width: 300px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: black;
+    border-radius: 10px;
+    text-align: center;
+    gap: 50px;
+}
+.card .center{
+    display: flex;
+    gap: 1px;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.card .center img{
+    width: 100px;
+    align-items: center;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card .top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.card .top button{
+    background-color: rgb(85, 168, 85);
+    color: white;
+    font-size: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+}
+.card .top h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+
+.card .center .center_text{
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 3px 2px;
+    gap: 2px;
+    height: 100%;
+}
+.card .center .center_text h2{
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      font-size: larger;
+      text-align: center;
+}
+
+.card .center .center_text p{
+    font-size: smaller;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+.card .center .center_text h3{
+  color: rgb(122, 168, 152);
+  display: flex;
+  width: 100%;
+  text-align:end;
+  gap: 5px;
+}
+
+.card .center .center_btm{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    width: 100%;
+    padding: 2px;
+}
+.card .center .center_btm button{
+  background-color:white;
+  border: none;
+  width: 100%;
+  padding: 1px;
+  font-size: small;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.card .center .center_btm button:last-child{
+    background-color: rgb(0, 136, 255);
+    color: white;
+    border-radius: 10px;
+    width: 50%;
+    font-size: smaller;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+}
+
+.card .buttom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.card .buttom p{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 200;
+  font-size: small;
+  font-style: normal;
+}
+
+.card .buttom button{
+    border: 0.1px solid rgb(169, 165, 165);
+    box-shadow: 2px 4px 21px black;
+    border-radius: 50px 10px;
+    padding: 1px;
+    display: flex;
+    justify-content: center;
+}
+
+.card .buttom button:hover{
+    background-color: rgb(26, 154, 208);
+    border: none ;
+    transition: 1 ease;
+    color: white;
+    box-shadow: 2px 4px black;
+}
